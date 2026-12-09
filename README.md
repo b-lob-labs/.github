@@ -10,9 +10,24 @@ This repository contains the public organization profile, shared GitHub template
 |---|---|
 | `profile/README.md` | Public GitHub organization profile |
 | `assets/brand/` | Brand assets used by the organization profile |
-| `ISSUE_TEMPLATE/` | Shared issue templates (planned) |
-| `PULL_REQUEST_TEMPLATE.md` | Shared pull request template (planned) |
+| `.github/ISSUE_TEMPLATE/` | Shared issue templates |
+| `pull_request_template.md` | Shared pull request template |
 | `workflow-templates/` | Reusable workflow templates (planned) |
+
+## Shared GitHub Templates
+
+The [issue templates](.github/ISSUE_TEMPLATE/) guide contributors in reporting
+requirements, defects, and improvements. The [pull request template](pull_request_template.md)
+prompts contributors to describe scope, impact, and verification.
+
+GitHub uses the templates from this repository's default branch as defaults for
+B-LOB Labs repositories. A repository can override the shared pull request
+template with its own. A repository with valid issue templates or issue template
+configuration in its own `.github/ISSUE_TEMPLATE/` overrides the entire shared
+issue template set.
+
+See [GitHub's default community files documentation](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file)
+for placement and precedence.
 
 ## Brand Identity
 
@@ -35,7 +50,7 @@ B-LOB Labs aims to maintain consistent development practices across its software
 - Automated workflows
 - Release management
 
-Standards and shared templates will be introduced progressively.
+Development standards will be introduced progressively.
 
 ## Governance
 

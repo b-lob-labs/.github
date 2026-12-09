@@ -1,6 +1,6 @@
 # AGENTS.md — b-lob-labs/.github
 
-Version: 1.0
+Version: 1.1
 
 ## RA-01 — Repository Identity
 
@@ -12,13 +12,17 @@ activity here as public.
 
 ## RA-02 — Governance Resolution
 
-Resolve STD-001 through STD-004 and the applicable decisions at the approved
-governance revision, normally on `main`. Consult the authorized local copy when
-available or the authorized remote source. Verify the exact commit against
-trusted approval evidence and confirm its relationship to the authoritative
-branch. Read the applicable documents from that commit. Record the resolved SHA
-and supporting evidence in an authorized private context. If access or
-verification fails, notify the Human Responsible and pause dependent work.
+Use the Governance index to identify the standards applicable to the task.
+Resolve those standards and the relevant decisions at the approved Governance
+revision, normally on `main`. Apply STD-005 where relevant to product
+lifecycle work and shared GitHub configuration.
+
+Prefer the authorized local copy. Consult the authorized remote source when
+needed. Verify the exact commit against trusted approval evidence and confirm
+its relationship to the authoritative branch. Read the applicable documents
+from that commit. Record the resolved SHA and supporting evidence in an
+authorized private context. If the approved revision is unavailable or cannot
+be verified, notify the Human Responsible and pause dependent work.
 
 ## RA-03 — Operational Scope
 
@@ -30,6 +34,7 @@ operational root. Apply STD-004 delegation for analysis, implementation,
 integration, and release. Infer the mandate from unambiguous requests and
 proceed autonomously within it. Ask when a material ambiguity or required
 approval remains.
+Technical access and approvals do not grant operational authority.
 
 ## RA-04 — Repository Structure
 
@@ -37,9 +42,9 @@ approval remains.
 - `profile/README.md` is the public GitHub organization profile.
 - `assets/brand/` contains the profile's public horizontal logos for light and
   dark themes.
-- The repository README identifies issue templates, a pull request template,
-  and workflow templates as planned. Verify tracked paths and GitHub placement
-  rules before adding or changing shared files.
+- `.github/ISSUE_TEMPLATE/` contains the shared issue templates.
+- `pull_request_template.md` is the shared pull request template.
+- Verify tracked paths and GitHub placement rules before changing shared files.
 
 ## RA-05 — Environment & Tooling
 
